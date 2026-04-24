@@ -1,0 +1,338 @@
+
+body { font-family: "Roboto", sans-serif;}
+
+#logo img
+{
+width: 66.81px;
+height: 79.38px;
+}
+
+header{
+    box-shadow: rgba(red, green, blue, alpha);
+}
+header li
+{
+display: inline;
+}
+header>ul
+{
+text-align: center;
+}
+a
+{
+text-decoration: none;
+color: #000;
+}
+#logo
+{
+padding: 10%;
+}
+li
+{padding: 1%;
+}
+#sec01
+{
+height: 79vh;
+background-image: url(https://preview.colorlib.com/theme/rooftop/img/header-bg.png);
+background-repeat: no-repeat;
+background-size: contain;
+background-position: center;
+}
+#sec02
+{
+background-image: url(https://preview.colorlib.com/theme/rooftop/img/book-table-bg.png);
+background-repeat: no-repeat;
+background-position: right;
+height: 180px;
+width: 92px;
+position: fixed;
+right: 0;
+top: 35%;
+}
+#sec03
+{
+background-image: url(https://preview.colorlib.com/theme/rooftop/img/view-menu-bg.png);
+background-repeat: no-repeat;
+background-position: left;
+height: 180px;
+width: 92px;
+position: fixed;
+left: 0;
+top: 35%;
+}
+.sec04
+{
+text-align: center;
+color: white;
+font-weight: 500;
+font-size: 78px;
+letter-spacing: 10.8px;
+}
+.div
+{
+color: white;
+text-align: center;
+position: absolute;
+top: 50%;
+left:50%;
+transform: translate(-50%,-50%);
+}
+.book
+{
+position: absolute;
+top: 70px;
+left: 10px;
+font-size: 12px;
+font-weight: 100;
+transform: rotate(270deg);
+white-space: nowrap;
+transition: 0.4s;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.book a
+{
+color: #ffffff;
+}
+
+.book:hover
+{
+rotate: 90deg;
+color: #000000;
+}
+
+.book a:hover
+{
+color: #000000;
+}
+
+.view
+{
+position: absolute;
+top: 70px;
+font-size: 13px;
+font-weight: 100;
+transform: rotate(90deg);
+white-space: nowrap;
+transition: 0.4s;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+z-index: 99;
+}
+.view a
+{    
+color: #000;
+}
+.view:hover
+{
+rotate: -90deg;
+color: darkkhaki;
+}
+.view a:hover
+{
+color: darkkhaki;
+}
+
+#sec05
+{
+width: 70px;
+height: 100px;
+position: absolute;
+left:50%;
+transform:translate(-50%);
+top:83%;
+}
+body
+{
+font-family: 'Roboto', sans-serif;
+}
+#sec06
+{
+position: absolute;
+top: 1200px;
+left: 350px;
+font-weight: 40;
+font-size: 60px;
+font-family: 'Times New Roman', Times, serif;
+padding: 2%;
+}
+#sec07
+{
+opacity: 100%;
+font-weight: 20;
+top: 1500px;
+position: absolute;
+line-height: 30px;
+left: 385px;
+}
+.branco
+{
+right: 25%;
+top: 1025px;
+position: absolute;
+z-index: 99;
+margin: 0;
+}
+.hr
+{
+opacity: 70%;
+}
+.paragrafo
+{
+opacity: 60%;
+margin: 0;
+}
+.part2
+{
+top: 1200px;
+}
+#sec08
+{
+position: relative;
+display: inline-block;
+right: -30%;
+font-style: italic;
+font-family: "Playfair Display", serif;
+}
+#sec08::after 
+{
+content: "";
+position: absolute;
+width: 100%;
+border: solid gray 1px;
+left: 0;
+top: 100%;
+opacity: 40%;
+}
+
+.SEEFULL
+{
+position: absolute;
+top: 1700px;
+left: 380px;
+font-weight: 360;
+}
+
+#SEEFULL
+{
+padding: 11%;
+height: 100px;
+color: #ffffff;
+background-color: #ad9966;;
+white-space: nowrap;
+border: none;
+transition: all 0.4s ease;
+}
+
+#SEEFULL:hover
+{
+background-color: white;
+border-color: #ad9966;
+color: #ad9966;
+border: 2px solid transparent;
+border: solid;
+border-width: 1px;
+transition: all 0.3s ease;
+}
+.fundo
+{
+height: 1050px;
+width: 600px;
+left: 50%;
+background-color: antiquewhite;
+opacity: 30%;
+position: relative;
+top: 90px;
+}
+.img1:hover
+{
+filter: brightness(50%);
+transform: scale(1.1);
+overflow: hidden;
+display: inline-block;
+}
+.img1
+{
+position: absolute;
+left: 21%;
+top: 1925px;
+transition: all 0.4s ease;
+overflow: hidden;
+display: inline-block;
+}
+.img2:hover
+{
+filter: brightness(50%);
+transform: scale(1.1);
+overflow: hidden;
+display: inline-block;
+}
+.img2
+{
+position: absolute;
+right: 24.5%;
+top: 2300px;
+transition: all 0.4s ease;
+overflow: hidden;
+display: inline-block;
+}
+.img3:hover
+{
+filter: brightness(50%);
+transform: scale(1.1);
+overflow: hidden;
+display: inline-block;
+}
+.img3
+{
+position: absolute;
+left: 26.2%;
+top: 2770px;
+transition: all 0.4s ease;
+overflow: hidden;
+display: inline-block;
+}
+.img4:hover
+{
+filter: brightness(50%);
+transform: scale(1.1);
+overflow: hidden;
+display: inline-block;
+}
+.img4
+{
+position:absolute ;
+top: 2890px;
+right: 19.3%;
+transition: all 0.4s ease;
+overflow: hidden;
+display: inline-block;
+}
+.sushi
+{
+overflow: hidden;
+display: inline-block;
+}
+.massa
+{
+overflow: hidden;
+display: inline-block;
+}
+.biscoito
+{
+overflow: hidden;
+display: inline-block;
+}
+.arroz
+{
+overflow: hidden;
+display: inline-block;
+}
+.fundo2
+{
+    height: 1050px;
+    width: 700px;
+    left: 20%;
+    background-color: #faf5f0;
+    position: relative;
+    top: 1650px;
+}
